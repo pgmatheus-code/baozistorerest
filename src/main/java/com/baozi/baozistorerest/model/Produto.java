@@ -15,7 +15,7 @@ public class Produto {
 	private Long id;
 	
 	private String nome;
-	private BigDecimal preço;
+	private BigDecimal preco;
 	private Boolean estoque;	
 	
 	public Long getId() {
@@ -30,11 +30,11 @@ public class Produto {
 	public void setNome(String nome) {
 		this.nome = nome;
 	}
-	public BigDecimal getPreço() {
-		return preço;
+	public BigDecimal getPreco() {
+		return preco;
 	}
-	public void setPreço(BigDecimal preço) {
-		this.preço = preço;
+	public void setPreco(BigDecimal preco) {
+		this.preco = preco;
 	}
 	public Boolean getEstoque() {
 		return estoque;
@@ -44,11 +44,11 @@ public class Produto {
 	}
 	@Override
 	public String toString() {
-		return "Produto [id=" + id + ", nome=" + nome + ", preço=" + preço + ", estoque=" + estoque + "]";
+		return "Produto [id=" + id + ", nome=" + nome + ", preço=" + preco + ", estoque=" + estoque + "]";
 	}
 	@Override
 	public int hashCode() {
-		return Objects.hash(estoque, id, nome, preço);
+		return Objects.hash(estoque, id, nome, preco);
 	}
 	@Override
 	public boolean equals(Object obj) {
@@ -60,6 +60,6 @@ public class Produto {
 			return false;
 		Produto other = (Produto) obj;
 		return Objects.equals(estoque, other.estoque) && Objects.equals(id, other.id)
-				&& Objects.equals(nome, other.nome) && Objects.equals(preço, other.preço);
+				&& Objects.equals(nome, other.nome) && Objects.equals(preco, other.preco);
 	}
 }
